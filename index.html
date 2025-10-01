@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz #2</title>
+    <style>
+        body {
+            background-color: #f63059;
+        }
+
+        h1 {
+            color: white;
+            text-align: center;
+            font-size: 80px;
+            margin-top: 10px;
+        }
+
+        h2 {
+            color: white;
+            text-align: center;
+            font-size: 40px;
+            padding-top: 20px;
+        }
+        div{
+            background-color: #111111;
+            width: 95%;
+            margin: auto;
+            align-items: center;
+            text-align: center;
+            justify-content: center;
+        }
+
+        .services-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .service-box {
+            background: #2a2a2a;
+            padding: 10px;
+            border-radius: 8px;
+            gap: 10px;
+            margin-top: 20px;
+            margin-bottom: 30px;
+        }
+
+        .service-box i {
+            font-size: 30px;
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        .service-box h3 {
+            margin: 10px 0;
+            font-size: 18px;
+            color: #ff9933;
+        }
+
+        .service-box p {
+            font-size: 14px;
+            color: #bbb;
+        }
+
+        .service-box.orange {
+            background: #ff9933;
+        }
+
+        .service-box.orange h3,
+        .service-box.orange p {
+            color: white;
+        }
+
+        .iconcolor {
+            color: white;
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <h1>Responsive Service Section Design</h1>
+    <div>
+        <h2>OUR SERVICES</h2>
+        <div class="services-container">
+
+            <div class="service-box">
+                <i class="fa-regular fa-rectangle-xmark iconcolor"></i>
+                <h3>Web Development</h3>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Error voluptatibus tempore nihil modi dolore beatae totam</p>
+            </div>
+
+            <div class="service-box orange">
+                <i class="fas fa-mobile-alt iconcolor"></i>
+                <h3>App Development</h3>
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Explicabo rerum qui accusantium laboriosam velit sed</p>
+            </div>
+
+            <div class="service-box">
+                <i class="fas fa-paint-brush iconcolor"></i>
+                <h3>Web Design</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Optio soluta sequi nulla? Voluptates ratione dolorem commodi non.</p>
+            </div>
+
+            <div class="service-box">
+                <i class="fas fa-laptop iconcolor"></i>
+                <h3>Responsive Design</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Vel doloribus reiciendis inventore est dolorem quod</p>
+            </div>
+
+            <div class="service-box">
+                <i class="fas fa-bullhorn iconcolor"></i>
+                <h3>Advertising</h3>
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ipsum, a! Cumque, aspernatur. Deserunt illo deleniti</p>
+            </div>
+
+            <div class="service-box">
+                <i class="fab fa-wordpress iconcolor"></i>
+                <h3>WordPress</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quidem. Qui, cumque. Deserunt illo deleniti</p>
+            </div>
+</body>
+
+</html>
